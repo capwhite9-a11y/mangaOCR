@@ -1,0 +1,12 @@
+mangaOCR
+Copyright 2026 mangaOCR Contributors
+
+This project is licensed under the Apache License, Version 2.0.
+
+Third-Party Notices (Optional Runtime & Model Packs):
+- ONNX Runtime (https://github.com/microsoft/onnxruntime) — MIT License.
+  Dynamically loaded via reflection at runtime when bundled by the host app.
+- PaddleOCR / RapidOCR PP-OCRv5 mobile models (https://github.com/PaddlePaddle/PaddleOCR,
+  https://github.com/RapidAI/RapidOCR) — Apache License 2.0.
+  Model weights are not committed to this repository; convert/package on demand via tools/convert_ppocrv5_to_ort.py.
+- OkHttp (https://square.github.io/okhttp/) — Apache License 2.0.

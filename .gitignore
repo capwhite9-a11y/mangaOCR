@@ -1,0 +1,17 @@
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+*.hprof
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+# Keep large binary weights and runtime archives out of Git history (distribute via Releases).
+*.onnx
+*.ort
+*.zip
+*.aar
+!gradle/wrapper/gradle-wrapper.jar
